@@ -1,0 +1,660 @@
+[
+  {
+    "file": "4in1.module",
+    "group": null,
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "87E7BDEA-BCC6-474C-8879-3AF02E38E266.sgmodule",
+    "group": null,
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "Bodian.module",
+    "group": null,
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "DiDiClean.sgmodule",
+    "group": null,
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-00-core-003-boxjs-898d12c578.sgmodule",
+    "group": "core",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-00-core-004-sub-store-c3e8aea06d.sgmodule",
+    "group": "core",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-10-functional-007-google-0891303f1a.sgmodule",
+    "group": "functional",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-10-functional-008-module-463da86ea2.sgmodule",
+    "group": "functional",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-10-functional-009-youtube-c54def8938.sgmodule",
+    "group": "functional",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-10-functional-010-fileball-251f625d74.sgmodule",
+    "group": "functional",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-10-functional-035-vvebo-5bf860f60a.sgmodule",
+    "group": "functional",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-10-functional-097-twitter-image-8b16386901.sgmodule",
+    "group": "functional",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-10-functional-098-redirect-5911e5ec3e.sgmodule",
+    "group": "functional",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-001-blockadvertisers-ef86a3cb19.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-011-module-526a409855.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-012-module-a324abffb7.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-013-module-40eaec2900.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-014-module-0e48478ca5.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-015-module-33748505e7.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-016-module-61bd42aec1.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-017-module-e946bfefbe.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-018-qq-9367510262.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-019-imaicai-d26c0e088a.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-020-cosmospodcast-ec6a0b8395.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-021-module-dfd37fd67a.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-022-module-385ec0dca3.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-023-module-8dd08a358d.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-024-module-5e70e59067.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-025-module-008d44f6f0.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-026-module-e7b19e9c2b.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-027-module-0319920b57.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-028-module-fb7c8eae07.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-029-module-ac9604691d.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-030-module-353aacb2e2.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-033-module-98f67ee35f.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-034-ai-1769e287b1.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-036-reddit-22bd08525f.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-037-12306-4ab5d065a8.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-039-adultra-b5963d8021.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-040-module-3316f10263.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-041-vgtime-61f66ce801.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-042-adsense-8ab94ec508.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-20-ad-blocking-043-module-3387560cc2.sgmodule",
+    "group": "ad-blocking",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-038-wps-ea4dce75ba.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-044-nicegram-3c8150dd0f.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-046-url-d19fe1b325.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-047-wps-78ee818684.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-049-vsco-9478ae5429.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-053-pandora-3a107bc758.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-057-lightroom-34e89d5dd2.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-059-imuseum-69ee4ade91.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-060-ilovepdf-01ce86ff51.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-061-grow-30ccd4229a.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-063-fabulous-b8625f46fb.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-064-ego-571dbcbeb9.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-065-drafts-2e7355d1d4.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-066-dayone-57046ac7bc.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-067-darkroom-5dcafe85ae.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-068-cubox-90d7eb8698.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-069-craft-1449614430.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-070-b612-4b917611bb.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-071-module-d347cfd448.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-072-module-4a5e9b8806.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-073-module-91c059bcd2.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-074-module-36a27ce31c.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-075-module-c8903c16c0.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-077-module-d5143873a1.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-078-module-5754cceb99.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-079-module-a38b8f513d.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-080-module-8cde03db29.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-081-module-41334378e9.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-082-module-aafab7a2e6.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-083-module-c0eb5d12c5.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-084-module-67281ee433.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-085-module-c91cbc55e2.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-086-module-c7455d8762.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-087-module-ffbc981b21.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-088-module-62eddb98ae.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-089-module-52b6b9654e.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-090-module-44b7f8a2a6.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-093-module-94eb7048fa.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-094-pdf-1ffc9b81e2.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-095-module-81084e873f.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-30-unlock-checkin-096-doc-8a7ad4744a.sgmodule",
+    "group": "unlock-checkin",
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "EgernLocal-99-disabled-ad-blocking-031-module-30d739838b.sgmodule",
+    "group": "disabled-ad-blocking",
+    "status": "disabled",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "Private.module",
+    "group": null,
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "RedBook.srmodule",
+    "group": null,
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "jd_price2.sgmodule",
+    "group": null,
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "recover.module",
+    "group": null,
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "script-hub.surge.sgmodule",
+    "group": null,
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "sr_direct_list.module",
+    "group": null,
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "sr_proxy_list.module",
+    "group": null,
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "sr_reject_list.module",
+    "group": null,
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  },
+  {
+    "file": "wloc.sgmodule",
+    "group": null,
+    "status": "unknown",
+    "source": null,
+    "last_sync": null
+  }
+]
